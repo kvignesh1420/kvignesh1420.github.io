@@ -1131,17 +1131,17 @@ ninja-keys::part(ninja-input-wrapper) {
 $barron-font: 'Lato', Verdana, Helvetica, sans-serif;
 $barron-link: #1772d0;
 $barron-link-hover: #f09228;
-$resume-beige: #f5efe2;
+$page-bg: #ffffff;
 
-// Soft cream background (warmer than the resume's #e8e6e1, which reads gray at full-page scale).
+// White page background, including the navbar and footer (the theme default footer is dark).
 :root {
-  --global-bg-color: #{$resume-beige};
+  --global-bg-color: #{$page-bg};
 }
 
 html:not([data-theme="dark"]) body,
 html:not([data-theme="dark"]) .navbar,
 html:not([data-theme="dark"]) footer.fixed-bottom {
-  background-color: $resume-beige;
+  background-color: $page-bg;
 }
 
 body,
